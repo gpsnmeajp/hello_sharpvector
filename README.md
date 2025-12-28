@@ -15,7 +15,9 @@ SharpVectorを使用したベクトルデータベースのサンプルプロジ
 ## 必要環境
 
 - .NET 9.0 SDK
-- OpenAI互換のエンベディングAPIサーバー（別途用意が必要です）
+- OpenAI互換のエンベディングAPIサーバー（別途用意が必要です, Base64形式に対応している必要があります）
+
+例: https://github.com/gpsnmeajp/fake-openai-server
 
 ## 依存パッケージ
 
@@ -66,3 +68,4 @@ MIT-0
 
 - [SharpVector GitHub](https://github.com/Build5Nines/SharpVector)
 - [Build5Nines](https://build5nines.com/)
+
